@@ -1,0 +1,2108 @@
+{
+ "files": [
+  {
+   "path": ".claude/agents/repo-tool.md",
+   "role": "required"
+  },
+  {
+   "path": ".claude/hooks/holy-time-is-money.mjs",
+   "role": "required"
+  },
+  {
+   "path": ".claude/htim-worker-settings.json",
+   "role": "required"
+  },
+  {
+   "path": ".claude/settings.json",
+   "role": "required"
+  },
+  {
+   "path": ".fmtignore",
+   "role": "required"
+  },
+  {
+   "path": ".gitignore",
+   "role": "required"
+  },
+  {
+   "path": ".htim.json",
+   "role": "required"
+  },
+  {
+   "path": "AGENTS.md",
+   "role": "required"
+  },
+  {
+   "path": "CONTRIBUTING.md",
+   "role": "required"
+  },
+  {
+   "path": "LICENSE",
+   "role": "required"
+  },
+  {
+   "path": "NOTICE",
+   "role": "required"
+  },
+  {
+   "path": "README.md",
+   "role": "required"
+  },
+  {
+   "path": "STRUCTURE.md",
+   "role": "required"
+  },
+  {
+   "path": "TEMPLATE-IDENTITY.json",
+   "role": "required"
+  },
+  {
+   "path": "UPGRADE.md",
+   "role": "required"
+  },
+  {
+   "path": "VERSION",
+   "role": "required"
+  },
+  {
+   "path": "bin/card-lint",
+   "role": "required"
+  },
+  {
+   "path": "bin/card-lint.md",
+   "role": "required"
+  },
+  {
+   "path": "bin/card-lint.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/_mainhook.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/_summary.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/_summary.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/admit",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/bell-guard.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/brief-reuse-guard.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/ctx-gate.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/ctx-meter",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/ctx-preguard.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/entry-stop.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/full-chain",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/gate-event",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/hold-guard.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/hot-loop-guard.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/inplace-guard.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/issue-repo-guard.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/land",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/memory-index-lint",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/owner-activity.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/owner-capture.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/owner-cmd-lint.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/running-script-guard.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/safe-kill",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/sanitize-wrap.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/shared-wt-guard.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/test-brief-reuse-guard.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/test-ctx-preguard.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/test-done-guard.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/test-hold-guard.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/test-inplace-guard.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/test-owner-cmd-lint.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/test-qwait-wall.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/test-step-time.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/test-tree-guard.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/test-worker-delete-guard.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/test-worker-scan-guard.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/test-worker-stop-guard.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/test_tree_reuse_guard.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/tree-guard.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/tree-reuse-guard.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/worker-ci-guard.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/worker-delete-guard.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/worker-scan-guard.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/gate/worker-stop-guard.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/helper",
+   "role": "required"
+  },
+  {
+   "path": "bin/ledger-report.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/lib/mode_guard.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/lib/setup_paths.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/lib/setup_paths.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/lib/test_setup_paths.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-handover-verify.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-handover.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-loop.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/abandon",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/abspath-link",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/analyst",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/android-test",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/artefactgate.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/artifact-sweep",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/autoland",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/autoland-dead-alarm",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/autoland-nudge",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/autoland_batch.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/autoland_blame.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/bg",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/board",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/brief-ready",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/card-inputs-copy",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/card-ledger",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/card-worktree",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/cardgate.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/cardgate_lane.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/cardgate_xfail.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/cards-running",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/cardtools-client.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/cardtools-serve",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/ci-local",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/ci-local-card",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/ci-queue",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/ci-repo",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/ci-scaler",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/ci-tools-alarm",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/ci_infra.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/ci_local_core.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/ci_local_parity.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/ci_repo_profiles.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/claude-worker.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/crunch-check",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/cut-trigger",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/cutgate.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/dep-launch",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/disk-readers",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/doc-size-lint",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/done-add",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/donelib.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/dupcheck-gate",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/enforce-doctor",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/entry-doc",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/fablegate.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/fair-yield",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/feed",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/files_spec.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/flow-daily",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/flow-number",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/folder-wait",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/gc",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/gc_plugins/__init__.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/gc_plugins/build.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/gc_plugins/caches.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/gc_plugins/docker.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/gc_plugins/emulators.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/gc_plugins/handover.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/gc_plugins/hosts.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/gc_plugins/keep.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/gc_plugins/landtrash.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/gc_plugins/logs.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/gc_plugins/mac.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/gc_plugins/scratch.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/gc_plugins/test_handover.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/gc_plugins/test_keep.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/gc_plugins/worktrees.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/gc_plugins/wrap.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/generated_files.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/gh-run-wait",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/git-prune-remote",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/githyg.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/handover-confirm",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/handover-doctor",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/handover-gate",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/handover-pack",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/heavy-lock",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/hhs",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/hold-age",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/hold-check",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/holdlines.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/holy-time-is-money",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/hotbuild_class.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/hotstd-block",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/htim",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/idle-demand",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/idle-wait-alarm",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/inbox-collect",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/inbox-wait",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/io-log",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/issue-close-landed",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/issue-file",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/judge-brief",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/judge-card.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/judge-loop.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/judge-unjudged",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/judge_tier.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/ladder",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/land-card.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/land-group",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/land-guard",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/land-unit",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/land-unit-tests.tsv",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/lander",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/launchdup.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/lesson-add",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/lessons-block",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/lessons-for",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/lib/argguard.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/lib/argguard.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/lib/job-path.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/lib/machine-names.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/lib/napchg.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/lib/wait_active.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/live-work",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/localstamp.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/lockhog",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/lost-time",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/machine-settings",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/machines-ready",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/main-land",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/mdaai-commit",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/mdaai-issue-feeder",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/note",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/okwait.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/orders",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/owner-order",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/owner-q",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/pack-build",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/place-run",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/program",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/progress-gate",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/promise-due",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/prune-card-remote",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/public-push-guard",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/qwait-flock",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/qwait-mark",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/regmerge.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/remind-at",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/remote-leftovers",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/rest",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/sccache-ensure.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/scratch-dir",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/scratch-reap",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/shared-commit",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/ship",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/ship-sha-tree",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/speed-params",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/start-cost",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/state-snapshot.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/step-time",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/stopped-cards",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/swap-file",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/switched-on",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/target-guard.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-autoland-fastland.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-autoland-nudge.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-autoland-places.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-autoland-train.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-bg-launchd.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-cardgate-lane.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-cardgate-membuild.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-cardgate-owncheck.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-cardtools-android-orphan.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-cardtools-android-xml.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-cardtools-shiptar.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-cardtools.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-ci-local-slotclean.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-cutgate-policyfile.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-cutgate.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-daily-ci-timer.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-enforce-doctor.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-extlane-bwrap-screens.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-flow-daily.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-folder-wait.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-guards-on.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-land-card-deadlock.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-machine-settings.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-mdaai-issue-feeder.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-newhost-queue.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-owner-q.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-queue-setup.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-remind-at.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-rm-guard.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-sccache-ensure.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-scratch-dir.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-start-cost.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-work.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-worker-scratch-keep.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-worker-telemetry-waitloop.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/test-worker-token-stop.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/testfiles_gate.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/tests/test-autoland-index.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/tests/test-cardgate-generated.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/tests/test-commit-hooks.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/tests/test-cutgate-dotpath.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/tests/test-disk-readers.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/tests/test-feed.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/tests/test-finish-base.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/tests/test-idle-wait.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/tests/test-land-remove.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/tests/test-lockclaim.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/tests/test-poolcut.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/tests/test-repair-lane.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/tests/test-round-abandon.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/tests/test-slurm-use.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/timeout-lint",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/tools-list",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/tree-overlap.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/treecache",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/ui-gate",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/unjudged",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/wait-active",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/watchdog",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/work",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/worker-prompt",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/worker-reap",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/worker-scratch-lib.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/worker-stop",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/worker_telemetry.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/wt-clean.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/wt-inventory",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/wt-reap",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/wt-sweep",
+   "role": "required"
+  },
+  {
+   "path": "bin/main-ops/wtcap_lib.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/mdaai-path.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/mode",
+   "role": "required"
+  },
+  {
+   "path": "bin/projects",
+   "role": "required"
+  },
+  {
+   "path": "bin/q",
+   "role": "required"
+  },
+  {
+   "path": "bin/r2_evidence.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/shadow/env.sh",
+   "role": "required"
+  },
+  {
+   "path": "bin/shadow/kill",
+   "role": "required"
+  },
+  {
+   "path": "bin/shadow/killall",
+   "role": "required"
+  },
+  {
+   "path": "bin/shadow/pkill",
+   "role": "required"
+  },
+  {
+   "path": "bin/shadow/sudo",
+   "role": "required"
+  },
+  {
+   "path": "bin/state-now.py",
+   "role": "required"
+  },
+  {
+   "path": "bin/worker-observe.py",
+   "role": "required"
+  },
+  {
+   "path": "forms/README.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/clients/_template/CLIENT.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/clients/_template/COMMUNICATION.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/clients/_template/CONTACTS.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/clients/_template/README.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/clients/_template/contracts/README.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/company/POLICIES.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/company/PROFILE.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/company/SERVICES.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/knowledge/GLOSSARY.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/knowledge/STANDARDS.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/knowledge/decisions/_template.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/people/_template/PERSON.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/people/_template/README.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/profiles/geodesy/DATA-SAFETY.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/profiles/geodesy/FORMATS.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/profiles/geodesy/GLOSSARY.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/profiles/geodesy/LIFECYCLE.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/profiles/geodesy/README.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/profiles/geodesy/RED-LINES.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/profiles/geodesy/STANDING.add.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/profiles/geodesy/overlay/company/SERVICES.geodesy.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/profiles/geodesy/overlay/knowledge/STANDARDS.geodesy.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/profiles/geodesy/overlay/projects/_template/AGENTS.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/profiles/geodesy/overlay/projects/_template/SURVEY.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/profiles/geodesy/overlay/projects/_template/data/processed/STEPS.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/profiles/geodesy/overlay/projects/_template/field/FIELD-LOG.template.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/profiles/geodesy/overlay/projects/_template/qa/ACCURACY-REPORT.template.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/projects/_template/DELIVERABLES.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/projects/_template/MILESTONES.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/projects/_template/PROJECT.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/projects/_template/README.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/projects/_template/SCOPE.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/projects/_template/data/processed/README.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/projects/_template/data/raw/README.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/projects/_template/deliverables/README.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/projects/_template/field/README.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/projects/_template/invoicing/README.md",
+   "role": "required"
+  },
+  {
+   "path": "forms/projects/_template/qa/README.md",
+   "role": "required"
+  },
+  {
+   "path": "ops/autoland/tla/FastRoad.tla",
+   "role": "required"
+  },
+  {
+   "path": "ops/autoland/tla/GroupSearch.tla",
+   "role": "required"
+  },
+  {
+   "path": "ops/autoland/tla/JudgeBeside.tla",
+   "role": "required"
+  },
+  {
+   "path": "ops/autoland/tla/check.sh",
+   "role": "required"
+  },
+  {
+   "path": "ops/bundle/tla/BundleShip.cfg",
+   "role": "required"
+  },
+  {
+   "path": "ops/bundle/tla/BundleShip.tla",
+   "role": "required"
+  },
+  {
+   "path": "ops/bundle/tla/BundleShip_AppsOlderMarker.cfg",
+   "role": "required"
+  },
+  {
+   "path": "ops/bundle/tla/BundleShip_LedgerDrop.cfg",
+   "role": "required"
+  },
+  {
+   "path": "ops/bundle/tla/BundleShip_PushNoGreen.cfg",
+   "role": "required"
+  },
+  {
+   "path": "ops/bundle/tla/BundleShip_ShipWhileRed.cfg",
+   "role": "required"
+  },
+  {
+   "path": "ops/bundle/tla/BundleShip_UnlockBeforeDeploy.cfg",
+   "role": "required"
+  },
+  {
+   "path": "ops/bundle/tla/check.sh",
+   "role": "required"
+  },
+  {
+   "path": "ops/fair-yield/tla/ThreadDoor.tla",
+   "role": "required"
+  },
+  {
+   "path": "ops/fair-yield/tla/check.sh",
+   "role": "required"
+  },
+  {
+   "path": "ops/fmt/format.sh",
+   "role": "required"
+  },
+  {
+   "path": "ops/git-hooks/commit-msg",
+   "role": "required"
+  },
+  {
+   "path": "ops/git-hooks/post-commit",
+   "role": "required"
+  },
+  {
+   "path": "ops/git-hooks/pre-commit",
+   "role": "required"
+  },
+  {
+   "path": "ops/git-hooks/pre-push",
+   "role": "required"
+  },
+  {
+   "path": "ops/keeper/install.sh",
+   "role": "required"
+  },
+  {
+   "path": "ops/keeper/mdaai-main.service",
+   "role": "required"
+  },
+  {
+   "path": "ops/keeper/mdaai-main.timer",
+   "role": "required"
+  },
+  {
+   "path": "ops/newhost/RUNBOOK.md",
+   "role": "required"
+  },
+  {
+   "path": "ops/newhost/add-machine",
+   "role": "required"
+  },
+  {
+   "path": "ops/newhost/bootstrap.sh",
+   "role": "required"
+  },
+  {
+   "path": "ops/newhost/places",
+   "role": "required"
+  },
+  {
+   "path": "ops/newhost/pxe/Dockerfile",
+   "role": "required"
+  },
+  {
+   "path": "ops/newhost/pxe/askdisk.sh",
+   "role": "required"
+  },
+  {
+   "path": "ops/newhost/pxe/boot.ipxe.tmpl",
+   "role": "required"
+  },
+  {
+   "path": "ops/newhost/pxe/disks.py",
+   "role": "required"
+  },
+  {
+   "path": "ops/newhost/pxe/dnsmasq.conf.tmpl",
+   "role": "required"
+  },
+  {
+   "path": "ops/newhost/pxe/fill.py",
+   "role": "required"
+  },
+  {
+   "path": "ops/newhost/pxe/late.sh",
+   "role": "required"
+  },
+  {
+   "path": "ops/newhost/pxe/menu.ipxe",
+   "role": "required"
+  },
+  {
+   "path": "ops/newhost/pxe/preseed.cfg.tmpl",
+   "role": "required"
+  },
+  {
+   "path": "ops/newhost/pxe/pxe_http.py",
+   "role": "required"
+  },
+  {
+   "path": "ops/newhost/pxe/setup.sh",
+   "role": "required"
+  },
+  {
+   "path": "ops/newhost/settings.example.toml",
+   "role": "required"
+  },
+  {
+   "path": "ops/packs.json",
+   "role": "required"
+  },
+  {
+   "path": "ops/slurm/README.md",
+   "role": "required"
+  },
+  {
+   "path": "ops/slurm/cgroup.conf",
+   "role": "required"
+  },
+  {
+   "path": "ops/slurm/job-epilog",
+   "role": "required"
+  },
+  {
+   "path": "ops/slurm/job-prolog",
+   "role": "required"
+  },
+  {
+   "path": "ops/slurm/lan.conf",
+   "role": "required"
+  },
+  {
+   "path": "ops/slurm/slurm-run",
+   "role": "required"
+  },
+  {
+   "path": "ops/slurm/slurm-setup",
+   "role": "required"
+  },
+  {
+   "path": "ops/slurm/slurm-size",
+   "role": "required"
+  },
+  {
+   "path": "ops/slurm/slurm.conf",
+   "role": "required"
+  },
+  {
+   "path": "ops/slurm/slurmctld-small.conf",
+   "role": "required"
+  },
+  {
+   "path": "ops/slurm/srun-lan",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-analyst.service",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-analyst.timer",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-autoland-dead.service",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-brief-ready.service",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-cardtools.socket",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-cardtools@.service",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-ci-scaler.service",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-ci-tools-alarm.service",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-ci-tools-alarm.timer",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-crunch-check.service",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-crunch-check.timer",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-daily-ci.service",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-daily-ci.timer",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-dep-launch.service",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-dep-launch.timer",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-folder-wait.service",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-folder-wait.timer",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-gc-handover.service",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-gc-handover.timer",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-hold-check.service",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-hold-check.timer",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-idle-wait-watch.service",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-idle-wait-watch.timer",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-idle-wait.service",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-idle-wait.timer",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-io-log.service",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-issue-feeder.service",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-issue-feeder.timer",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-lander.service",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-lander.timer",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-machines-ready.service",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-machines-ready.timer",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-speed-params.service",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-speed-params.timer",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-stopped-cards.service",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-stopped-cards.timer",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-tools-list.service",
+   "role": "required"
+  },
+  {
+   "path": "ops/systemd/mdaai-tools-list.timer",
+   "role": "required"
+  },
+  {
+   "path": "scripts/format.sh",
+   "role": "required"
+  },
+  {
+   "path": "setup.example.toml",
+   "role": "required"
+  },
+  {
+   "path": "setup/KNOWN.md",
+   "role": "required"
+  },
+  {
+   "path": "setup/WIZARD-WINDOWS.md",
+   "role": "required"
+  },
+  {
+   "path": "setup/WIZARD.md",
+   "role": "required"
+  },
+  {
+   "path": "setup/hooks.tsv",
+   "role": "required"
+  },
+  {
+   "path": "setup/mdaai-setup",
+   "role": "required"
+  },
+  {
+   "path": "setup/timers.tsv",
+   "role": "required"
+  },
+  {
+   "path": "state/GOVERNANCE.md",
+   "role": "required"
+  },
+  {
+   "path": "state/ISSUE-REPOS.tsv",
+   "role": "required"
+  },
+  {
+   "path": "state/fleet/REGISTRY.md",
+   "role": "required"
+  },
+  {
+   "path": "state/packs/INDEX.tsv",
+   "role": "required"
+  },
+  {
+   "path": "state/packs/cards-lanes.md",
+   "role": "required"
+  },
+  {
+   "path": "state/packs/handover-context.md",
+   "role": "required"
+  },
+  {
+   "path": "state/packs/machines-cleanup.md",
+   "role": "required"
+  },
+  {
+   "path": "state/packs/mistakes.md",
+   "role": "required"
+  },
+  {
+   "path": "state/packs/models-budgets.md",
+   "role": "required"
+  },
+  {
+   "path": "state/packs/public-release.md",
+   "role": "required"
+  },
+  {
+   "path": "state/packs/testing.md",
+   "role": "required"
+  },
+  {
+   "path": "state/packs/web-deploy.md",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/ADMIT.json",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/ADVISOR.md",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/ANALYST",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/APP-DEV-STANDARD.md",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/BOOT.md",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/CARD-CONTRACT.md",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/CARD-LANES.tsv",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/CI-CAPACITY",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/CI-EXCEPTIONS.tsv",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/CI-PART-INPUTS.tsv",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/CI-PART-REUSE",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/CI-RUNNERS",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/CRUNCH",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/DOC-STANDARD.md",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/FACTORY.md",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/FLOW-STRICT-PATHS",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/FLOW-TARGETS",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/FLOW.tsv",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/GC-PLAYWRIGHT-PINS",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/GC.tsv",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/GENERATED-FILES.tsv",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/HEAVY-LOCK-CAP",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/HHS-CASES.tsv",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/JUDGE-TIERS.tsv",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/LADDER.md",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/LESSONS.md",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/MACHINE-TOOLS.tsv",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/MACHINES.md",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/MAIN-FG-60S.md",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/METHOD-HEADER.md",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/MODE",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/MODES.json",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/NIGHT-MODE.md",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/OWNCHECK-LINKS",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/OWNCHECK-SETUP.tsv",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/PAUSED-UNITS.tsv",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/PREJOIN",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/PROCESS-IMPROVEMENTS.md",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/PROGRESS",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/PROJECT-PRIORITY",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/PROJECT-REPOS.tsv",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/PUBLIC-PUSH-ALLOW.tsv",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/PUBLIC-REPOS.tsv",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/QUEUE-SWITCH",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/SANITIZE-RULES.md",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/SCREENS-REPOS.tsv",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/SHARED-WT-WRITE",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/SPEED-PARAMS.tsv",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/STANDING.md",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/STOPPED-AUTO",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/SUITE-PATTERNS.tsv",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/TOOL-REPO-STANDARD.md",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/TOOLS-UNGUARDED.txt",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/UI-FILES.tsv",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/WORK-STATE.tsv",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/WORKER-LIMITS",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/WORKTREE-CAP",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/WT-INTEGRATION",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/WT-KEEP",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/ladder-history.tsv",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/machine-settings/README.md",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/machine-settings/write-queue.conf",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/repo-setup/README.md",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/tool-repo-templates/J.brief.md",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/tool-repo-templates/KB.brief.md",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/tool-repo-templates/POL.brief.md",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/tool-repo-templates/PUB.brief.md",
+   "role": "required"
+  },
+  {
+   "path": "state/rules/tool-repo-templates/REPO.brief.md",
+   "role": "required"
+  },
+  {
+   "path": "tests/main-ops/test_cutgate_plus_sep.py",
+   "role": "required"
+  }
+ ]
+}
